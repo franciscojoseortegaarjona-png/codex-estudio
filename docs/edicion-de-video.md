@@ -56,3 +56,8 @@ Referencia de producción de principio a fin: [OpenMontage](https://github.com/O
 
 - Conserva las pistas separadas. Equilibra primero el diálogo y después añade la música por debajo. Si el nivel musical fijo invade palabras o deja huecos, usa automatización o un compresor de cadena lateral activado por la voz. Ajusta la recuperación en torno a las pausas de frase para que el fondo no suba entre sílabas. [Atenuación automática, Adobe](https://helpx.adobe.com/premiere/desktop/add-audio-effects/adjust-volume-and-levels/automatically-duck-audio.html) · [Filtros de audio de FFmpeg](https://ffmpeg.org/ffmpeg-filters.html#sidechaincompress)
 - Compara la mezcla con y sin música a una sonoridad similar. Evalúa inteligibilidad, entradas, salidas y la sensación de bombeo. Mide sonoridad integrada y pico verdadero en el archivo final codificado. El reel de práctica usa −16 LUFS como objetivo propio. Para un encargo de emisión, sigue las especificaciones del destino, como −23 LUFS si se exige EBU R 128. [EBU R 128](https://tech.ebu.ch/publications/r128)
+
+## Detección de negro accidental
+
+- En la exportación final, usa `ffmpeg -hide_banner -i entrada.mp4 -vf 'blackdetect=d=0:pix_th=0.10:pic_th=0.98' -an -f null -` para localizar incluso un solo fotograma casi negro. El filtro informa de intervalos candidatos en segundos.
+- Comprueba cada aviso con el fotograma anterior y el siguiente. Un negro dentro de un empalme puede revelar un hueco. Los fundidos, las escenas oscuras y los cierres a negro se valoran según la intención del montaje. [Filtro blackdetect, FFmpeg](https://ffmpeg.org/ffmpeg-filters.html#blackdetect_002c-blackdetect_005fvulkan)
