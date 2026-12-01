@@ -19,3 +19,13 @@
 - Exporta según destino. Si se desconoce el destino técnico y se necesita un archivo de revisión, usa MP4 H.264 con AAC y conserva la cadencia del montaje. Para versiones verticales, reencuadra planos y recoloca rótulos.
 - Reproduce la exportación completa cuando sea posible. Revisa inicio, cierre, cuadros negros accidentales, cortes de audio, sincronía, legibilidad y encuadre. Comprueba con FFprobe resolución, fps, duración, códecs y pistas. Indica qué revisiones se hicieron y cuáles requieren reproducción visual o escucha.
 - Entrega versiones identificables, proyecto o código editable cuando exista y las pistas solicitadas. Guarda el feedback validado como preferencia del proyecto. Generaliza una preferencia a otros proyectos solo cuando el usuario indique que es habitual.
+
+## Reels a partir de una toma en bruto
+
+1. **Transcribe y selecciona.** Localiza falsos arranques, repeticiones y pausas largas. Conserva la toma más clara de cada frase y deja respirar las ideas. Usa las marcas de silencio como candidatos a corte y confirma los empalmes con el audio.
+2. **Cierra el corte antes de animar.** Mantén los tramos elegidos con sus tiempos de origen. Recalcula la sincronía de los subtítulos y los gráficos cada vez que cambie el montaje.
+3. **Da énfasis según lo que se dice.** Divide los subtítulos en bloques legibles y destaca la palabra que lleva la idea. Haz entrar cifras, listas y llamadas a la acción con su frase. Reserva los acercamientos y las curvas con rebote para momentos que ganen énfasis. Usa las referencias para estudiar ritmo, composición y movimiento.
+4. **Revisa en vertical.** Para Reels, TikTok y Shorts, usa 9:16 y 1080 × 1920 como referencia de entrega. Mantén cara y rótulos fuera de las zonas cubiertas por la interfaz. Usa 60 fps si el material y el encargo lo justifican.
+5. **Haz tres revisiones.** Revisa primero cortes y palabras truncadas, después encuadre, sincronía y gráficos y, por último, audio y exportación. Si eliges −14 LUFS como objetivo para redes, mide el archivo final y revisa también los picos. Incluye SRT editable y, cuando se soliciten, portada y textos de publicación.
+
+Referencia del flujo por pasadas: [Edita tus Reels con Codex, Viegas Estudio](https://viegasestudio.com/recursos-gratis/r-0ac2925d/guias/reels-codex/).
