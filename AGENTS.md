@@ -7,4 +7,6 @@
 - Carga las skills de `.agents/skills` según la tarea. Aplica estas condiciones también a sus ejemplos y flujos opcionales.
 - Usa entornos aislados y fija versiones. Realiza pruebas con entradas sintéticas y registra por separado descargas, instalaciones y resultados de pruebas.
 
+- En trabajos de vídeo, aplica el [flujo de edición](docs/edicion-de-video.md) desde la selección de tomas hasta la revisión de la exportación.
+
 Estas instrucciones proceden de la petición de migración. Las instrucciones y preferencias de Claude requieren su exportación.
