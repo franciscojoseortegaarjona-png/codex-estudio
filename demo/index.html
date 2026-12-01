@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<title>Prueba local de Codex</title>
+<h1>Prueba local de Codex</h1>
+<button type="button">Comprobar interacción</button>
+<output aria-live="polite"></output>
+<script>
+  document.querySelector('button').addEventListener('click', () => {
+    document.querySelector('output').textContent = 'Interacción verificada';
+  });
+</script>
+</html>
