@@ -37,3 +37,11 @@ Referencia del flujo por pasadas: [Edita tus Reels con Codex, Viegas Estudio](ht
 - Guarda el montaje base. En cada revisión cambia el plano, la pista o el gráfico indicado. Para sacar variantes vertical, horizontal o cuadrada, revisa el encuadre y los rótulos en cada formato.
 
 Referencia para el brief y la revisión por planos: [Cómo crear vídeos con Codex, Pexo](https://pexo.ai/es/blog/how-to-make-videos-with-openai-codex-8578).
+
+## Producción completa a partir de una idea
+
+- Cuando el enfoque esté abierto, considera hasta tres ángulos de guion y elige según público, objetivo y material disponible. Si hay una pieza de referencia accesible, identifica su estructura y ritmo para desarrollar un guion propio.
+- Antes de renderizar, anota por escena la voz, el plano previsto y el recurso que falta. Prioriza las tomas propias y los archivos con licencia compatible. Registra el enlace, la licencia y la atribución de cada recurso externo, incluida la música.
+- Para un encargo de 0 €, combina locución local, metraje disponible y composición en Remotion. En la primera revisión comprueba que cada plano ayuda a entender la narración. Después verifica la licencia de los recursos, la sincronía y la exportación antes de entregar.
+
+Referencia de producción de principio a fin: [OpenMontage](https://github.com/OpenMontageInc/OpenMontage).
