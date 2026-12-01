@@ -66,3 +66,8 @@ Referencia de producción de principio a fin: [OpenMontage](https://github.com/O
 
 - Para localizar pausas visuales breves en una exportación, prueba `ffmpeg -hide_banner -i entrada.mp4 -vf 'freezedetect=n=-60dB:d=0.4' -an -f null -`. El filtro señala tramos con poca diferencia entre fotogramas. Ajusta los 0,4 s y la tolerancia según el ritmo y el movimiento de la pieza.
 - Comprueba los avisos contra el montaje. Un título estático, un plano casi inmóvil o una animación lenta también pueden activarlos. Si el aviso llega al final del archivo, puede aparecer solo el inicio. En ese caso, comprueba la duración y los últimos fotogramas con FFprobe. [Filtro freezedetect, FFmpeg](https://ffmpeg.org/ffmpeg-filters.html#freezedetect)
+
+## Detección de cortes de audio por canal
+
+- Para localizar huecos breves en el audio codificado, prueba `ffmpeg -hide_banner -i entrada.mp4 -vn -af 'silencedetect=n=-55dB:d=0.12:m=1' -f null -`. Ajusta el umbral y la duración al ruido y al ritmo del material. La opción `m=1` comprueba cada canal y puede detectar un canal silenciado mientras el otro sigue sonando.
+- Escucha antes, durante y después de cada aviso. Contrasta el máster con las pistas de origen: una pausa intencional también se detecta y la música puede ocultar un corte de voz si solo se analiza la mezcla. [Filtro silencedetect, FFmpeg](https://ffmpeg.org/ffmpeg-filters.html#silencedetect)
