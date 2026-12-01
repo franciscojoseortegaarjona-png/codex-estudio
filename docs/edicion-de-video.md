@@ -71,3 +71,8 @@ Referencia de producción de principio a fin: [OpenMontage](https://github.com/O
 
 - Para localizar huecos breves en el audio codificado, prueba `ffmpeg -hide_banner -i entrada.mp4 -vn -af 'silencedetect=n=-55dB:d=0.12:m=1' -f null -`. Ajusta el umbral y la duración al ruido y al ritmo del material. La opción `m=1` comprueba cada canal y puede detectar un canal silenciado mientras el otro sigue sonando.
 - Escucha antes, durante y después de cada aviso. Contrasta el máster con las pistas de origen: una pausa intencional también se detecta y la música puede ocultar un corte de voz si solo se analiza la mezcla. [Filtro silencedetect, FFmpeg](https://ffmpeg.org/ffmpeg-filters.html#silencedetect)
+
+## Verificación de sincronía audiovisual
+
+- Si sospechas que una cadena de exportación, conversión o captura desplaza el audio, pasa por ella una referencia con destellos y pitidos simultáneos. Genera una muestra con `ffmpeg -f lavfi -i 'avsynctest=s=320x180:fr=30:sr=48000:p=1:d=4[out0][out1]' -c:v libx264 -c:a aac referencia.mp4`.
+- En el archivo de salida, compara el tiempo del fotograma del destello con el inicio del pitido en la forma de onda. Un resultado positivo al restar destello de pitido indica que el audio llega tarde. Mide al principio y al final de la cadena. Si el desfase cambia a lo largo del vídeo, investiga la deriva antes de aplicar un desplazamiento fijo. Para metraje real, usa eventos visibles y audibles como una claqueta o una palmada. [Fuente avsynctest, FFmpeg](https://ffmpeg.org/ffmpeg-filters.html#avsynctest)
