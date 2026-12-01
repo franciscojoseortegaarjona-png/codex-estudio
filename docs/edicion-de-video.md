@@ -61,3 +61,8 @@ Referencia de producción de principio a fin: [OpenMontage](https://github.com/O
 
 - En la exportación final, usa `ffmpeg -hide_banner -i entrada.mp4 -vf 'blackdetect=d=0:pix_th=0.10:pic_th=0.98' -an -f null -` para localizar incluso un solo fotograma casi negro. El filtro informa de intervalos candidatos en segundos.
 - Comprueba cada aviso con el fotograma anterior y el siguiente. Un negro dentro de un empalme puede revelar un hueco. Los fundidos, las escenas oscuras y los cierres a negro se valoran según la intención del montaje. [Filtro blackdetect, FFmpeg](https://ffmpeg.org/ffmpeg-filters.html#blackdetect_002c-blackdetect_005fvulkan)
+
+## Detección de imagen congelada
+
+- Para localizar pausas visuales breves en una exportación, prueba `ffmpeg -hide_banner -i entrada.mp4 -vf 'freezedetect=n=-60dB:d=0.4' -an -f null -`. El filtro señala tramos con poca diferencia entre fotogramas. Ajusta los 0,4 s y la tolerancia según el ritmo y el movimiento de la pieza.
+- Comprueba los avisos contra el montaje. Un título estático, un plano casi inmóvil o una animación lenta también pueden activarlos. Si el aviso llega al final del archivo, puede aparecer solo el inicio. En ese caso, comprueba la duración y los últimos fotogramas con FFprobe. [Filtro freezedetect, FFmpeg](https://ffmpeg.org/ffmpeg-filters.html#freezedetect)
