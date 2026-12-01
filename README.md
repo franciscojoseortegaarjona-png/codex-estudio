@@ -1,6 +1,6 @@
 # Codex Estudio
 
-Configuración privada y reproducible para vídeo, locución, subtítulos, web y análisis local. El historial de pruebas y las limitaciones del entorno original están en [INFORME.md](INFORME.md).
+Configuración reproducible para vídeo, locución, subtítulos, web y análisis local. El historial de pruebas y las limitaciones del entorno original están en [INFORME.md](INFORME.md).
 
 ## Preparación en Codex Cloud
 
