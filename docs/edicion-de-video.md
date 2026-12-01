@@ -45,3 +45,9 @@ Referencia para el brief y la revisión por planos: [Cómo crear vídeos con Cod
 - Para un encargo de 0 €, combina locución local, metraje disponible y composición en Remotion. En la primera revisión comprueba que cada plano ayuda a entender la narración. Después verifica la licencia de los recursos, la sincronía y la exportación antes de entregar.
 
 Referencia de producción de principio a fin: [OpenMontage](https://github.com/OpenMontageInc/OpenMontage).
+
+## Continuidad de audio y legibilidad en móvil
+
+- Prueba un corte en J cuando la voz o el ambiente del plano siguiente puedan anticipar el cambio. Usa un corte en L para mantener una explicación mientras entra un plano de recurso o una reacción. Ajusta el desfase escuchando el empalme y comprueba que la palabra inicial quede completa. [Cortes en J y L, Adobe](https://helpx.adobe.com/ca/premiere/desktop/edit-projects/trim-clips/perform-j-cuts-and-l-cuts.html)
+- Ajusta los subtítulos al tiempo del audio en el montaje, incluso si la frase empieza debajo del plano anterior. Corrige a mano la transcripción automática. Si el sonido aporta información, describe también el efecto o identifica a quien habla cuando la imagen no lo aclare. [Subtítulos accesibles, W3C](https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded)
+- Revisa el vertical con la interfaz y el texto de publicación previstos para el destino. La zona útil depende de dónde aparezcan botones, descripciones y elementos interactivos. Comprueba en una pantalla pequeña que todo lo esencial se pueda leer y que los rótulos no compitan entre sí. [Especificaciones de anuncios en el feed, TikTok](https://ads.tiktok.com/resources/help/article/tiktok-auction-in-feed-ads?lang=en)
