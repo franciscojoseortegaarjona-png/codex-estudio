@@ -29,3 +29,11 @@
 5. **Haz tres revisiones.** Revisa primero cortes y palabras truncadas, después encuadre, sincronía y gráficos y, por último, audio y exportación. Si eliges −14 LUFS como objetivo para redes, mide el archivo final y revisa también los picos. Incluye SRT editable y, cuando se soliciten, portada y textos de publicación.
 
 Referencia del flujo por pasadas: [Edita tus Reels con Codex, Viegas Estudio](https://viegasestudio.com/recursos-gratis/r-0ac2925d/guias/reels-codex/).
+
+## Vídeos que empiezan sin metraje
+
+- Empieza por el material que tengas: un guion, una voz, fotografías propias o un brief. Define duración, formato, tono y número de planos. Si el producto debe reconocerse con precisión, usa varias fotos propias y comprueba logotipo, color y envase en el montaje.
+- Convierte el brief en un plan de planos con duración, encuadre, movimiento y audio previsto. Para una locución, ajusta los cambios de plano a sus ideas y pausas. Compón con recursos disponibles y gráficos animados en Remotion. Mezcla voz, música y efectos por separado.
+- Guarda el montaje base. En cada revisión cambia el plano, la pista o el gráfico indicado. Para sacar variantes vertical, horizontal o cuadrada, revisa el encuadre y los rótulos en cada formato.
+
+Referencia para el brief y la revisión por planos: [Cómo crear vídeos con Codex, Pexo](https://pexo.ai/es/blog/how-to-make-videos-with-openai-codex-8578).
